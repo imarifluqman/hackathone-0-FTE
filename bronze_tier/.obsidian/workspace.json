@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "2b25daa14bc212fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "eae3569ddb3bd797",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "29fb998f9f7a8064",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e4bdb51fc134838c",
+    "type": "split",
+    "children": [
+      {
+        "id": "31a428491ce8b090",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8fc832029837cc95",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "979735bb41d35813",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c1c2ea2ec392f199",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6e90709d92da755b",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6b4a11bbd7f8f71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "44182119fd124006",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "20211107b719fe88",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "2bd696f7657e507e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8e8e6cf36ca1a64f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4e66347675177e75",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "8fc832029837cc95",
+  "lastOpenFiles": [
+    "Done/FILE_email_from_client.md",
+    "Approved/FILE_email_from_client.md",
+    "Needs_Action/FILE_email_from_client.md",
+    "Needs_Action/FILE_Client_Invoice_Request.md",
+    "Inbox/email from client.md",
+    "Needs_Action/FILE_Untitled.md",
+    "Inbox/Client_request.md",
+    "Inbox/email_2.md",
+    "Dashboard.md",
+    "Logs/2026-02-25.json",
+    "scripts/__pycache__/filesystem_watcher.cpython-313.pyc",
+    "main.py.tmp.15999.1772047659929",
+    "Inbox/Client_Invoice_Request.md",
+    "CLAUDE.md",
+    "Needs_Action/EMAIL_1.md"
+  ]
+}
